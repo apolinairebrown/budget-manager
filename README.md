@@ -12,7 +12,7 @@ cd budget-manager
 python --version        # must be 3.10 or newer (use python3 if python is not found)
 ```
 
-## Run
+## How to Run
 
 All commands run from the project root:
 
